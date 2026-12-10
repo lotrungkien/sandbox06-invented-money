@@ -1,0 +1,20 @@
+# third-party character assets, Blender files, renders, narration
+assets/*
+!assets/README.md
+*.blend
+*.blend1
+*.fbx
+*.FBX
+out/
+work/
+production/overlay/frames/
+production/overlay/*.mov
+production/sfx/out/
+production/sfx/sounds_user/
+production/sfx/_sources/
+# simulation results
+simulation/results*/
+simulation/replays/
+__pycache__/
+*.pyc
+.DS_Store

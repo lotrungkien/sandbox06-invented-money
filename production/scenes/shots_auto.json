@@ -1,0 +1,1218 @@
+[
+ {
+  "block": 1,
+  "vo_start": 0.1,
+  "vo_end": 2.91,
+  "text": "Ninety-nine AIs. No money.",
+  "cut_in": 0.0,
+  "cut_out": 3.2
+ },
+ {
+  "block": 1,
+  "vo_start": 3.45,
+  "vo_end": 6.21,
+  "text": "Generations later, the poor came for the rich.",
+  "cut_in": 3.2,
+  "cut_out": 6.98
+ },
+ {
+  "block": 2,
+  "vo_start": 7.23,
+  "vo_end": 12.17,
+  "text": "Three villages. Each one eats only one food, and never the food it makes.",
+  "cut_in": 6.98,
+  "cut_out": 12.41
+ },
+ {
+  "block": 2,
+  "vo_start": 12.66,
+  "vo_end": 15.61,
+  "text": "Fishers eat fruit. Gardeners eat grain.",
+  "cut_in": 12.41,
+  "cut_out": 15.69
+ },
+ {
+  "block": 2,
+  "vo_start": 15.94,
+  "vo_end": 17.44,
+  "text": "Foresters eat fish.",
+  "cut_in": 15.69,
+  "cut_out": 17.81
+ },
+ {
+  "block": 3,
+  "vo_start": 18.06,
+  "vo_end": 21.4,
+  "text": "Fish rots in a day. Grain keeps for weeks.",
+  "cut_in": 17.81,
+  "cut_out": 21.54
+ },
+ {
+  "block": 3,
+  "vo_start": 21.79,
+  "vo_end": 24.57,
+  "text": "Shells never rot, and nobody can eat them.",
+  "cut_in": 21.54,
+  "cut_out": 25.02
+ },
+ {
+  "block": 4,
+  "vo_start": 25.27,
+  "vo_end": 28.04,
+  "text": "Each villager is a simple evolving AI.",
+  "cut_in": 25.02,
+  "cut_out": 28.34
+ },
+ {
+  "block": 4,
+  "vo_start": 28.59,
+  "vo_end": 33.04,
+  "text": "Eight days without food, it dies. The best pass on their habits.",
+  "cut_in": 28.34,
+  "cut_out": 33.42
+ },
+ {
+  "block": 5,
+  "vo_start": 33.67,
+  "vo_end": 36.88,
+  "text": "One world could be a fluke, so we ran five hundred.",
+  "cut_in": 33.42,
+  "cut_out": 37.04
+ },
+ {
+  "block": 5,
+  "vo_start": 37.29,
+  "vo_end": 41.88,
+  "text": "Over two hundred thousand generations. Millions of AI lives.",
+  "cut_in": 37.04,
+  "cut_out": 42.29
+ },
+ {
+  "block": 6,
+  "vo_start": 42.54,
+  "vo_end": 45.46,
+  "text": "So how do ninety-nine hungry AIs get out of this?",
+  "cut_in": 42.29,
+  "cut_out": 45.7
+ },
+ {
+  "block": 6,
+  "vo_start": 45.95,
+  "vo_end": 48.24,
+  "text": "And once they do, who ends up rich?",
+  "cut_in": 45.7,
+  "cut_out": 50.42
+ },
+ {
+  "block": 7,
+  "vo_start": 50.67,
+  "vo_end": 55.53,
+  "text": "This fisher met someone carrying exactly the fruit he needed twenty-two times.",
+  "cut_in": 50.42,
+  "cut_out": 55.74
+ },
+ {
+  "block": 7,
+  "vo_start": 55.99,
+  "vo_end": 59.45,
+  "text": "Twenty-two times, the answer was no. They don't eat fish.",
+  "cut_in": 55.74,
+  "cut_out": 59.83
+ },
+ {
+  "block": 8,
+  "vo_start": 60.08,
+  "vo_end": 63.13,
+  "text": "Economists call this the double coincidence of wants.",
+  "cut_in": 59.83,
+  "cut_out": 63.36
+ },
+ {
+  "block": 8,
+  "vo_start": 63.61,
+  "vo_end": 68.02,
+  "text": "It's the starting point of a classic 1989 model of how money begins.",
+  "cut_in": 63.36,
+  "cut_out": 68.33
+ },
+ {
+  "block": 8,
+  "vo_start": 68.58,
+  "vo_end": 71.41,
+  "text": "We handed it to ninety-nine evolving AIs.",
+  "cut_in": 68.33,
+  "cut_out": 71.54
+ },
+ {
+  "block": 8,
+  "vo_start": 71.79,
+  "vo_end": 76.34,
+  "text": "Not chatbots. Just a handful of numbers each, shaped by who survives.",
+  "cut_in": 71.54,
+  "cut_out": 76.66
+ },
+ {
+  "block": 9,
+  "vo_start": 76.91,
+  "vo_end": 79.65,
+  "text": "On the eighth day, all ninety-nine starved.",
+  "cut_in": 76.66,
+  "cut_out": 79.88
+ },
+ {
+  "block": 9,
+  "vo_start": 80.13,
+  "vo_end": 83.42,
+  "text": "On the same day. The next generation, the same.",
+  "cut_in": 79.88,
+  "cut_out": 83.66
+ },
+ {
+  "block": 9,
+  "vo_start": 83.91,
+  "vo_end": 86.8,
+  "text": "For ten generations, not a single trade.",
+  "cut_in": 83.66,
+  "cut_out": 87.14
+ },
+ {
+  "block": 10,
+  "vo_start": 87.39,
+  "vo_end": 92.26,
+  "text": "Then, in generation ten, a gardener we'll call Moss does something stupid.",
+  "cut_in": 87.14,
+  "cut_out": 92.53
+ },
+ {
+  "block": 10,
+  "vo_start": 92.78,
+  "vo_end": 95.86,
+  "text": "He's offered a fish. Moss doesn't eat fish.",
+  "cut_in": 92.53,
+  "cut_out": 96.1
+ },
+ {
+  "block": 10,
+  "vo_start": 96.35,
+  "vo_end": 97.15,
+  "text": "He takes it anyway.",
+  "cut_in": 96.1,
+  "cut_out": 97.4
+ },
+ {
+  "block": 11,
+  "vo_start": 97.65,
+  "vo_end": 101.74,
+  "text": "And he trades it to a forester for grain. Moss didn't want the fish.",
+  "cut_in": 97.4,
+  "cut_out": 101.79
+ },
+ {
+  "block": 11,
+  "vo_start": 102.04,
+  "vo_end": 106.95,
+  "text": "He wanted what the fish could get him. The first money in this world is a fish.",
+  "cut_in": 101.79,
+  "cut_out": 107.29
+ },
+ {
+  "block": 12,
+  "vo_start": 107.54,
+  "vo_end": 109.5,
+  "text": "There's one problem with fish money.",
+  "cut_in": 107.29,
+  "cut_out": 109.57
+ },
+ {
+  "block": 13,
+  "vo_start": 109.82,
+  "vo_end": 113.03,
+  "text": "Thirty-three of Moss's fish rotted before he could spend them.",
+  "cut_in": 109.57,
+  "cut_out": 113.32
+ },
+ {
+  "block": 13,
+  "vo_start": 113.57,
+  "vo_end": 116.93,
+  "text": "That season, nobody survived. Not even Moss.",
+  "cut_in": 113.32,
+  "cut_out": 117.31
+ },
+ {
+  "block": 14,
+  "vo_start": 117.56,
+  "vo_end": 119.09,
+  "text": "What makes a good money, then?",
+  "cut_in": 117.31,
+  "cut_out": 119.39
+ },
+ {
+  "block": 14,
+  "vo_start": 119.64,
+  "vo_end": 123.18,
+  "text": "Across the island, a forester we'll call Ash thought he knew.",
+  "cut_in": 119.39,
+  "cut_out": 123.39
+ },
+ {
+  "block": 15,
+  "vo_start": 123.64,
+  "vo_end": 126.41,
+  "text": "Ash spends thirty-two days diving at the reef.",
+  "cut_in": 123.39,
+  "cut_out": 126.49
+ },
+ {
+  "block": 15,
+  "vo_start": 126.74,
+  "vo_end": 129.49,
+  "text": "Twenty-three shells, more than anyone alive.",
+  "cut_in": 126.49,
+  "cut_out": 129.61
+ },
+ {
+  "block": 15,
+  "vo_start": 129.86,
+  "vo_end": 131.28,
+  "text": "And he starves.",
+  "cut_in": 129.61,
+  "cut_out": 131.51
+ },
+ {
+  "block": 15,
+  "vo_start": 131.76,
+  "vo_end": 135.29,
+  "text": "In generation ten, a shell is worth exactly nothing.",
+  "cut_in": 131.51,
+  "cut_out": 135.58
+ },
+ {
+  "block": 16,
+  "vo_start": 135.83,
+  "vo_end": 139.28,
+  "text": "How does something worth nothing become the thing everyone wants?",
+  "cut_in": 135.58,
+  "cut_out": 141.96
+ },
+ {
+  "block": 17,
+  "vo_start": 142.21,
+  "vo_end": 143.88,
+  "text": "Moss's trick spreads.",
+  "cut_in": 141.96,
+  "cut_out": 144.02
+ },
+ {
+  "block": 17,
+  "vo_start": 144.27,
+  "vo_end": 148.06,
+  "text": "More and more villagers take food they can't eat, just to pass it on.",
+  "cut_in": 144.02,
+  "cut_out": 148.41
+ },
+ {
+  "block": 17,
+  "vo_start": 148.66,
+  "vo_end": 152.1,
+  "text": "And they learn to prefer grain, because grain barely rots.",
+  "cut_in": 148.41,
+  "cut_out": 152.5
+ },
+ {
+  "block": 17,
+  "vo_start": 152.75,
+  "vo_end": 157.01,
+  "text": "By generation fifteen, sixty-five villagers survive the season.",
+  "cut_in": 152.5,
+  "cut_out": 157.52
+ },
+ {
+  "block": 18,
+  "vo_start": 157.77,
+  "vo_end": 162.16,
+  "text": "In that generation, a gardener we'll call Clover takes a shell from a fisher.",
+  "cut_in": 157.52,
+  "cut_out": 162.54
+ },
+ {
+  "block": 18,
+  "vo_start": 162.79,
+  "vo_end": 166.52,
+  "text": "Next morning she hands it to a forester. And he gives her grain.",
+  "cut_in": 162.54,
+  "cut_out": 167.02
+ },
+ {
+  "block": 19,
+  "vo_start": 167.27,
+  "vo_end": 170.75,
+  "text": "In the whole world, that happened exactly once.",
+  "cut_in": 167.02,
+  "cut_out": 171.31
+ },
+ {
+  "block": 20,
+  "vo_start": 171.56,
+  "vo_end": 172.75,
+  "text": "It didn't stay once.",
+  "cut_in": 171.31,
+  "cut_out": 172.95
+ },
+ {
+  "block": 20,
+  "vo_start": 173.2,
+  "vo_end": 177.28,
+  "text": "About twenty-five generations later, shells beat grain and fish.",
+  "cut_in": 172.95,
+  "cut_out": 177.5
+ },
+ {
+  "block": 20,
+  "vo_start": 177.75,
+  "vo_end": 183.0,
+  "text": "Twenty generations after that, they changed hands more than five thousand times a lifetime.",
+  "cut_in": 177.5,
+  "cut_out": 183.55
+ },
+ {
+  "block": 21,
+  "vo_start": 183.8,
+  "vo_end": 185.17,
+  "text": "Nobody decided this.",
+  "cut_in": 183.55,
+  "cut_out": 185.4
+ },
+ {
+  "block": 21,
+  "vo_start": 185.65,
+  "vo_end": 189.84,
+  "text": "A shell became money because everyone expected everyone else to accept it.",
+  "cut_in": 185.4,
+  "cut_out": 190.21
+ },
+ {
+  "block": 21,
+  "vo_start": 190.46,
+  "vo_end": 192.96,
+  "text": "Economists call that a medium of exchange.",
+  "cut_in": 190.21,
+  "cut_out": 193.14
+ },
+ {
+  "block": 21,
+  "vo_start": 193.39,
+  "vo_end": 199.88,
+  "text": "And it's one of the outcomes the 1989 theory predicts: the good that's cheapest to keep tends to become money.",
+  "cut_in": 193.14,
+  "cut_out": 200.43
+ },
+ {
+  "block": 22,
+  "vo_start": 200.68,
+  "vo_end": 201.98,
+  "text": "Real people got there too.",
+  "cut_in": 200.43,
+  "cut_out": 202.17
+ },
+ {
+  "block": 22,
+  "vo_start": 202.42,
+  "vo_end": 206.48,
+  "text": "Cowrie shells were used as money across Africa and Asia for centuries.",
+  "cut_in": 202.17,
+  "cut_out": 206.82
+ },
+ {
+  "block": 23,
+  "vo_start": 207.07,
+  "vo_end": 210.5,
+  "text": "And this wasn't one lucky world. We ran a hundred of them.",
+  "cut_in": 206.82,
+  "cut_out": 210.72
+ },
+ {
+  "block": 23,
+  "vo_start": 210.97,
+  "vo_end": 214.5,
+  "text": "Some started with fruit money, some with grain, some with fish.",
+  "cut_in": 210.72,
+  "cut_out": 214.68
+ },
+ {
+  "block": 23,
+  "vo_start": 214.93,
+  "vo_end": 216.93,
+  "text": "Ninety-nine ended in shells.",
+  "cut_in": 214.68,
+  "cut_out": 217.36
+ },
+ {
+  "block": 24,
+  "vo_start": 217.61,
+  "vo_end": 221.64,
+  "text": "But money that never rots has a side effect. It piles up.",
+  "cut_in": 217.36,
+  "cut_out": 221.9
+ },
+ {
+  "block": 24,
+  "vo_start": 222.15,
+  "vo_end": 223.82,
+  "text": "The question is, where?",
+  "cut_in": 221.9,
+  "cut_out": 226.06
+ },
+ {
+  "block": 25,
+  "vo_start": 226.31,
+  "vo_end": 228.4,
+  "text": "Real economies have more than trading.",
+  "cut_in": 226.06,
+  "cut_out": 228.76
+ },
+ {
+  "block": 25,
+  "vo_start": 229.01,
+  "vo_end": 232.72,
+  "text": "So in a second experiment, we added the missing pieces one at a time.",
+  "cut_in": 228.76,
+  "cut_out": 233.24
+ },
+ {
+  "block": 25,
+  "vo_start": 233.49,
+  "vo_end": 237.25,
+  "text": "Prices are now bargained, and hungry people bargain badly.",
+  "cut_in": 233.24,
+  "cut_out": 237.48
+ },
+ {
+  "block": 25,
+  "vo_start": 237.73,
+  "vo_end": 241.1,
+  "text": "And when someone dies, their household inherits the shells.",
+  "cut_in": 237.48,
+  "cut_out": 241.54
+ },
+ {
+  "block": 26,
+  "vo_start": 241.79,
+  "vo_end": 248.74,
+  "text": "Five generations in, one forester household, house seventy-four, sits on over two hundred shells.",
+  "cut_in": 241.54,
+  "cut_out": 248.78
+ },
+ {
+  "block": 26,
+  "vo_start": 249.03,
+  "vo_end": 251.05,
+  "text": "Almost six times the average.",
+  "cut_in": 248.78,
+  "cut_out": 251.63
+ },
+ {
+  "block": 27,
+  "vo_start": 251.88,
+  "vo_end": 255.83,
+  "text": "One generation later, house seventy-four has fallen to thirty-eighth.",
+  "cut_in": 251.63,
+  "cut_out": 256.2
+ },
+ {
+  "block": 27,
+  "vo_start": 256.45,
+  "vo_end": 260.4,
+  "text": "In this world, rich families don't last. Watch what does.",
+  "cut_in": 256.2,
+  "cut_out": 260.84
+ },
+ {
+  "block": 28,
+  "vo_start": 261.09,
+  "vo_end": 263.72,
+  "text": "It isn't a family. It's a whole village.",
+  "cut_in": 260.84,
+  "cut_out": 264.12
+ },
+ {
+  "block": 28,
+  "vo_start": 264.37,
+  "vo_end": 267.36,
+  "text": "The foresters hold more than half of all the shells.",
+  "cut_in": 264.12,
+  "cut_out": 267.6
+ },
+ {
+  "block": 28,
+  "vo_start": 267.85,
+  "vo_end": 272.67,
+  "text": "In ninety-nine of a hundred worlds we ran, the forest village ended up richest.",
+  "cut_in": 267.6,
+  "cut_out": 272.94
+ },
+ {
+  "block": 28,
+  "vo_start": 273.19,
+  "vo_end": 273.88,
+  "text": "Remember that.",
+  "cut_in": 272.94,
+  "cut_out": 274.5
+ },
+ {
+  "block": 29,
+  "vo_start": 274.75,
+  "vo_end": 279.05,
+  "text": "Of course, when some people have piles of shells, other people get ideas.",
+  "cut_in": 274.5,
+  "cut_out": 279.42
+ },
+ {
+  "block": 30,
+  "vo_start": 279.67,
+  "vo_end": 281.38,
+  "text": "Next piece: theft.",
+  "cut_in": 279.42,
+  "cut_out": 281.84
+ },
+ {
+  "block": 30,
+  "vo_start": 282.09,
+  "vo_end": 286.03,
+  "text": "A thief who gets caught pays five shells and loses five days of work.",
+  "cut_in": 281.84,
+  "cut_out": 286.41
+ },
+ {
+  "block": 30,
+  "vo_start": 286.66,
+  "vo_end": 290.12,
+  "text": "In the first generation, there were over a hundred and thirty attempts.",
+  "cut_in": 286.41,
+  "cut_out": 290.29
+ },
+ {
+  "block": 30,
+  "vo_start": 290.54,
+  "vo_end": 292.42,
+  "text": "Fewer than one in three worked.",
+  "cut_in": 290.29,
+  "cut_out": 292.74
+ },
+ {
+  "block": 31,
+  "vo_start": 292.99,
+  "vo_end": 294.46,
+  "text": "Evolution took notice.",
+  "cut_in": 292.74,
+  "cut_out": 294.69
+ },
+ {
+  "block": 31,
+  "vo_start": 294.94,
+  "vo_end": 298.92,
+  "text": "A hundred generations later, attempts were down to about thirty-five.",
+  "cut_in": 294.69,
+  "cut_out": 299.18
+ },
+ {
+  "block": 31,
+  "vo_start": 299.43,
+  "vo_end": 300.76,
+  "text": "Crime didn't pay.",
+  "cut_in": 299.18,
+  "cut_out": 301.21
+ },
+ {
+  "block": 32,
+  "vo_start": 301.46,
+  "vo_end": 305.49,
+  "text": "The rich had a better idea. Pay the hungry to stand guard.",
+  "cut_in": 301.21,
+  "cut_out": 305.77
+ },
+ {
+  "block": 32,
+  "vo_start": 306.02,
+  "vo_end": 313.21,
+  "text": "At the peak, nearly four hundred working days in one lifetime, spent standing around protecting other people's shells.",
+  "cut_in": 305.77,
+  "cut_out": 313.51
+ },
+ {
+  "block": 33,
+  "vo_start": 313.76,
+  "vo_end": 317.31,
+  "text": "Theft was too risky, and now the rich had guards.",
+  "cut_in": 313.51,
+  "cut_out": 317.7
+ },
+ {
+  "block": 33,
+  "vo_start": 317.95,
+  "vo_end": 322.16,
+  "text": "That left the poor one last option. The one you saw at the very start.",
+  "cut_in": 317.7,
+  "cut_out": 324.23
+ },
+ {
+  "block": 34,
+  "vo_start": 324.48,
+  "vo_end": 329.1,
+  "text": "Revolt. It's built on a classic model of crowd behaviour from sociology.",
+  "cut_in": 324.23,
+  "cut_out": 329.38
+ },
+ {
+  "block": 34,
+  "vo_start": 329.63,
+  "vo_end": 332.91,
+  "text": "Everyone has a breaking point. Some will rise alone.",
+  "cut_in": 329.38,
+  "cut_out": 333.0
+ },
+ {
+  "block": 34,
+  "vo_start": 333.25,
+  "vo_end": 338.42,
+  "text": "Some only if half the village already has. And hunger lowers everyone's threshold.",
+  "cut_in": 333.0,
+  "cut_out": 338.79
+ },
+ {
+  "block": 35,
+  "vo_start": 339.04,
+  "vo_end": 343.98,
+  "text": "Only the poor can join, and only against someone with at least six times the average.",
+  "cut_in": 338.79,
+  "cut_out": 344.14
+ },
+ {
+  "block": 35,
+  "vo_start": 344.39,
+  "vo_end": 348.79,
+  "text": "The bigger the crowd, the better their odds. Win, and they split everything.",
+  "cut_in": 344.14,
+  "cut_out": 348.97
+ },
+ {
+  "block": 35,
+  "vo_start": 349.22,
+  "vo_end": 350.99,
+  "text": "Lose, and they pay for it.",
+  "cut_in": 348.97,
+  "cut_out": 351.31
+ },
+ {
+  "block": 36,
+  "vo_start": 351.56,
+  "vo_end": 354.52,
+  "text": "For eighteen generations, nothing happens.",
+  "cut_in": 351.31,
+  "cut_out": 355.15
+ },
+ {
+  "block": 37,
+  "vo_start": 355.4,
+  "vo_end": 358.91,
+  "text": "Generation two hundred and eighteen. Day thirty-six.",
+  "cut_in": 355.15,
+  "cut_out": 359.26
+ },
+ {
+  "block": 37,
+  "vo_start": 359.51,
+  "vo_end": 362.19,
+  "text": "A fisher with one single shell stands up.",
+  "cut_in": 359.26,
+  "cut_out": 362.35
+ },
+ {
+  "block": 38,
+  "vo_start": 362.6,
+  "vo_end": 367.44,
+  "text": "Thirty-five people against one forester with sixty-seven shells and no guards.",
+  "cut_in": 362.35,
+  "cut_out": 367.69
+ },
+ {
+  "block": 38,
+  "vo_start": 367.94,
+  "vo_end": 368.46,
+  "text": "They win.",
+  "cut_in": 367.69,
+  "cut_out": 368.77
+ },
+ {
+  "block": 39,
+  "vo_start": 369.02,
+  "vo_end": 370.05,
+  "text": "Did it change anything?",
+  "cut_in": 368.77,
+  "cut_out": 370.28
+ },
+ {
+  "block": 40,
+  "vo_start": 370.53,
+  "vo_end": 374.43,
+  "text": "The forester they toppled ends that same life with forty-three shells.",
+  "cut_in": 370.28,
+  "cut_out": 374.5
+ },
+ {
+  "block": 40,
+  "vo_start": 374.75,
+  "vo_end": 376.31,
+  "text": "Seventh richest in the world.",
+  "cut_in": 374.5,
+  "cut_out": 376.65
+ },
+ {
+  "block": 41,
+  "vo_start": 376.9,
+  "vo_end": 379.86,
+  "text": "Next door, a forester family we'll call the Oakes.",
+  "cut_in": 376.65,
+  "cut_out": 379.98
+ },
+ {
+  "block": 41,
+  "vo_start": 380.23,
+  "vo_end": 381.68,
+  "text": "Seven rebels come for them.",
+  "cut_in": 379.98,
+  "cut_out": 381.82
+ },
+ {
+  "block": 41,
+  "vo_start": 382.07,
+  "vo_end": 385.73,
+  "text": "They lose, and losers pay half their shells to the family they attacked.",
+  "cut_in": 381.82,
+  "cut_out": 385.81
+ },
+ {
+  "block": 41,
+  "vo_start": 386.06,
+  "vo_end": 389.34,
+  "text": "The Oakes end that life as the richest family in the world.",
+  "cut_in": 385.81,
+  "cut_out": 389.69
+ },
+ {
+  "block": 42,
+  "vo_start": 389.94,
+  "vo_end": 393.01,
+  "text": "Next generation, six more try. Same result.",
+  "cut_in": 389.69,
+  "cut_out": 393.09
+ },
+ {
+  "block": 43,
+  "vo_start": 393.34,
+  "vo_end": 395.58,
+  "text": "Then five fishers. Just five.",
+  "cut_in": 393.09,
+  "cut_out": 395.77
+ },
+ {
+  "block": 44,
+  "vo_start": 396.02,
+  "vo_end": 397.03,
+  "text": "The Oakes fall.",
+  "cut_in": 395.77,
+  "cut_out": 397.24
+ },
+ {
+  "block": 45,
+  "vo_start": 397.49,
+  "vo_end": 399.04,
+  "text": "And then there's Marlin.",
+  "cut_in": 397.24,
+  "cut_out": 399.12
+ },
+ {
+  "block": 45,
+  "vo_start": 399.37,
+  "vo_end": 403.21,
+  "text": "A fisher who, in one lifetime, leads three revolutions.",
+  "cut_in": 399.12,
+  "cut_out": 403.32
+ },
+ {
+  "block": 45,
+  "vo_start": 403.57,
+  "vo_end": 406.57,
+  "text": "Thirty-eight people. Thirty. Thirty-five.",
+  "cut_in": 403.32,
+  "cut_out": 406.73
+ },
+ {
+  "block": 45,
+  "vo_start": 406.98,
+  "vo_end": 409.43,
+  "text": "Three of the richest houses, down.",
+  "cut_in": 406.73,
+  "cut_out": 409.58
+ },
+ {
+  "block": 46,
+  "vo_start": 409.83,
+  "vo_end": 412.66,
+  "text": "And how rich does a man who led three revolutions end up?",
+  "cut_in": 409.58,
+  "cut_out": 412.84
+ },
+ {
+  "block": 47,
+  "vo_start": 413.09,
+  "vo_end": 416.43,
+  "text": "Four shells. Seventy-sixth out of ninety-nine.",
+  "cut_in": 412.84,
+  "cut_out": 416.54
+ },
+ {
+  "block": 47,
+  "vo_start": 416.79,
+  "vo_end": 421.4,
+  "text": "In three hundred and fifty generations, his family never once made the top ten.",
+  "cut_in": 416.54,
+  "cut_out": 421.6
+ },
+ {
+  "block": 48,
+  "vo_start": 421.85,
+  "vo_end": 426.16,
+  "text": "Fourteen revolts in ten generations. The poor won ten.",
+  "cut_in": 421.6,
+  "cut_out": 426.33
+ },
+ {
+  "block": 48,
+  "vo_start": 426.58,
+  "vo_end": 431.47,
+  "text": "Then they stopped. For a hundred and twenty generations, nobody rose again.",
+  "cut_in": 426.33,
+  "cut_out": 431.83
+ },
+ {
+  "block": 49,
+  "vo_start": 432.08,
+  "vo_end": 433.22,
+  "text": "Now look at the villages.",
+  "cut_in": 431.83,
+  "cut_out": 433.3
+ },
+ {
+  "block": 49,
+  "vo_start": 433.55,
+  "vo_end": 437.32,
+  "text": "Before the revolutions, the forest held about sixty percent of the shells.",
+  "cut_in": 433.3,
+  "cut_out": 437.4
+ },
+ {
+  "block": 49,
+  "vo_start": 437.65,
+  "vo_end": 440.82,
+  "text": "Even after ten winning revolutions, it held seventy.",
+  "cut_in": 437.4,
+  "cut_out": 440.94
+ },
+ {
+  "block": 50,
+  "vo_start": 441.19,
+  "vo_end": 445.84,
+  "text": "And across all hundred worlds, the number of revolts made no measurable difference.",
+  "cut_in": 440.94,
+  "cut_out": 445.95
+ },
+ {
+  "block": 50,
+  "vo_start": 446.2,
+  "vo_end": 450.07,
+  "text": "Even where they rose up most, the forest village kept about sixty percent.",
+  "cut_in": 445.95,
+  "cut_out": 450.22
+ },
+ {
+  "block": 50,
+  "vo_start": 450.47,
+  "vo_end": 454.15,
+  "text": "The revolutions brought down rich people. Never the rich village.",
+  "cut_in": 450.22,
+  "cut_out": 454.32
+ },
+ {
+  "block": 51,
+  "vo_start": 454.57,
+  "vo_end": 459.45,
+  "text": "Over three hundred and fifty generations, forty-eight different families took the top spot.",
+  "cut_in": 454.32,
+  "cut_out": 459.61
+ },
+ {
+  "block": 51,
+  "vo_start": 459.86,
+  "vo_end": 464.71,
+  "text": "Every single forester household had a turn. A fisher family, almost never.",
+  "cut_in": 459.61,
+  "cut_out": 464.89
+ },
+ {
+  "block": 51,
+  "vo_start": 465.14,
+  "vo_end": 468.53,
+  "text": "People rose and fell. The village stayed on top.",
+  "cut_in": 464.89,
+  "cut_out": 468.83
+ },
+ {
+  "block": 52,
+  "vo_start": 469.08,
+  "vo_end": 472.03,
+  "text": "Then what was protecting the forest? Not guards.",
+  "cut_in": 468.83,
+  "cut_out": 471.93
+ },
+ {
+  "block": 52,
+  "vo_start": 472.18,
+  "vo_end": 476.27,
+  "text": "Not luck. Every village learned by exactly the same rules.",
+  "cut_in": 471.93,
+  "cut_out": 478.58
+ },
+ {
+  "block": 53,
+  "vo_start": 478.83,
+  "vo_end": 480.59,
+  "text": "Our first guess was bargaining.",
+  "cut_in": 478.58,
+  "cut_out": 480.78
+ },
+ {
+  "block": 53,
+  "vo_start": 481.03,
+  "vo_end": 485.41,
+  "text": "A hungry fisher holding a fish that's turning has to sell fast, and cheap.",
+  "cut_in": 480.78,
+  "cut_out": 485.67
+ },
+ {
+  "block": 53,
+  "vo_start": 485.92,
+  "vo_end": 486.75,
+  "text": "It sounded right.",
+  "cut_in": 485.67,
+  "cut_out": 486.85
+ },
+ {
+  "block": 54,
+  "vo_start": 487.1,
+  "vo_end": 492.1,
+  "text": "So we tested it. We switched hunger off in every deal, and ran a hundred new worlds.",
+  "cut_in": 486.85,
+  "cut_out": 492.27
+ },
+ {
+  "block": 54,
+  "vo_start": 492.52,
+  "vo_end": 496.65,
+  "text": "The forest was still the richest village. In all one hundred.",
+  "cut_in": 492.27,
+  "cut_out": 496.86
+ },
+ {
+  "block": 54,
+  "vo_start": 497.11,
+  "vo_end": 497.9,
+  "text": "We were wrong.",
+  "cut_in": 496.86,
+  "cut_out": 498.06
+ },
+ {
+  "block": 55,
+  "vo_start": 498.31,
+  "vo_end": 500.39,
+  "text": "So we looked at what each village loses.",
+  "cut_in": 498.06,
+  "cut_out": 500.49
+ },
+ {
+  "block": 55,
+  "vo_start": 500.74,
+  "vo_end": 504.74,
+  "text": "About a quarter of everything a fisher catches rots before anyone takes it.",
+  "cut_in": 500.49,
+  "cut_out": 504.92
+ },
+ {
+  "block": 55,
+  "vo_start": 505.17,
+  "vo_end": 507.12,
+  "text": "A forester loses about three percent.",
+  "cut_in": 504.92,
+  "cut_out": 507.25
+ },
+ {
+  "block": 56,
+  "vo_start": 507.5,
+  "vo_end": 510.58,
+  "text": "And because grain keeps, other villagers accept it in trade.",
+  "cut_in": 507.25,
+  "cut_out": 510.74
+ },
+ {
+  "block": 56,
+  "vo_start": 510.99,
+  "vo_end": 514.39,
+  "text": "Foresters often pay for food with grain and keep their shells.",
+  "cut_in": 510.74,
+  "cut_out": 514.52
+ },
+ {
+  "block": 56,
+  "vo_start": 514.77,
+  "vo_end": 516.35,
+  "text": "Everyone else pays in shells.",
+  "cut_in": 514.52,
+  "cut_out": 516.5
+ },
+ {
+  "block": 56,
+  "vo_start": 516.75,
+  "vo_end": 521.41,
+  "text": "A small edge, every single lifetime, handed down for generations.",
+  "cut_in": 516.5,
+  "cut_out": 521.67
+ },
+ {
+  "block": 57,
+  "vo_start": 521.92,
+  "vo_end": 524.19,
+  "text": "If that's right, we should be able to flip it.",
+  "cut_in": 521.67,
+  "cut_out": 524.26
+ },
+ {
+  "block": 57,
+  "vo_start": 524.51,
+  "vo_end": 527.34,
+  "text": "Same villagers, same rules, one change.",
+  "cut_in": 524.26,
+  "cut_out": 527.47
+ },
+ {
+  "block": 57,
+  "vo_start": 527.72,
+  "vo_end": 530.94,
+  "text": "Fish now keeps for weeks, and grain rots overnight.",
+  "cut_in": 527.47,
+  "cut_out": 531.1
+ },
+ {
+  "block": 57,
+  "vo_start": 531.35,
+  "vo_end": 532.65,
+  "text": "A hundred new worlds.",
+  "cut_in": 531.1,
+  "cut_out": 532.78
+ },
+ {
+  "block": 58,
+  "vo_start": 533.03,
+  "vo_end": 535.73,
+  "text": "The forest village went from richest to poorest.",
+  "cut_in": 532.78,
+  "cut_out": 535.75
+ },
+ {
+  "block": 58,
+  "vo_start": 536.0,
+  "vo_end": 540.44,
+  "text": "Seven percent of the shells. Poorest in all one hundred worlds.",
+  "cut_in": 535.75,
+  "cut_out": 540.55
+ },
+ {
+  "block": 59,
+  "vo_start": 540.8,
+  "vo_end": 543.7,
+  "text": "Then we made every food spoil at the same speed.",
+  "cut_in": 540.55,
+  "cut_out": 543.74
+ },
+ {
+  "block": 60,
+  "vo_start": 543.99,
+  "vo_end": 547.2,
+  "text": "A third each. No rich village. Anywhere.",
+  "cut_in": 543.74,
+  "cut_out": 547.45
+ },
+ {
+  "block": 61,
+  "vo_start": 547.7,
+  "vo_end": 550.21,
+  "text": "Every revolt in this world went after a person.",
+  "cut_in": 547.45,
+  "cut_out": 550.27
+ },
+ {
+  "block": 61,
+  "vo_start": 550.52,
+  "vo_end": 555.03,
+  "text": "But what decided which village got rich wasn't a person, a family, or a guard.",
+  "cut_in": 550.27,
+  "cut_out": 555.19
+ },
+ {
+  "block": 61,
+  "vo_start": 555.44,
+  "vo_end": 559.79,
+  "text": "It was settled before anyone was born, by how fast their food went bad.",
+  "cut_in": 555.19,
+  "cut_out": 560.06
+ },
+ {
+  "block": 62,
+  "vo_start": 560.31,
+  "vo_end": 565.14,
+  "text": "To be clear about what this is. It's a simplified model, not a history of real economies.",
+  "cut_in": 560.06,
+  "cut_out": 565.26
+ },
+ {
+  "block": 62,
+  "vo_start": 565.51,
+  "vo_end": 573.43,
+  "text": "We chose the rules: how fast food spoils, how easy shells are to find, bargaining, inheritance, theft, guards and revolt.",
+  "cut_in": 565.26,
+  "cut_out": 573.58
+ },
+ {
+  "block": 63,
+  "vo_start": 573.83,
+  "vo_end": 579.64,
+  "text": "Everything else, who traded, what became money, who got rich and who rose up, they worked out on their own.",
+  "cut_in": 573.58,
+  "cut_out": 579.8
+ },
+ {
+  "block": 63,
+  "vo_start": 580.05,
+  "vo_end": 583.09,
+  "text": "The code is public, so anyone can check it or run it again.",
+  "cut_in": 579.8,
+  "cut_out": 583.3
+ },
+ {
+  "block": 64,
+  "vo_start": 583.55,
+  "vo_end": 586.77,
+  "text": "If you were born on these islands, which village would you choose?",
+  "cut_in": 583.3,
+  "cut_out": 588.27
+ }
+]
